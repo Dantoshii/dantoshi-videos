@@ -1,0 +1,187 @@
+{
+ "id": "alcohol",
+ "title": "¿Es pecado tomar alcohol? Esto dice la Biblia",
+ "scenes": [
+  {
+   "text": "Jesús convirtió el agua en vino... Entonces, ¿tomar alcohol es pecado? Mucha gente responde sin leer la Biblia. Y la respuesta real te va a sorprender.",
+   "preset": "goblet",
+   "params": {
+    "toWine": true
+   },
+   "overlay": {
+    "hook": {
+     "l1": "¿TOMAR",
+     "l2": "ES PECADO? 🍷",
+     "color": "#ff3a4a"
+    },
+    "pills": [
+     {
+      "text": "La respuesta te va a sorprender",
+      "at": 3.2,
+      "bg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "En las bodas de Caná, se acabó el vino en plena fiesta. Y el primer milagro de Jesús fue convertir agua en vino. Y no cualquier vino: el mejor de la boda. Juan, capítulo dos.",
+   "preset": "goblet",
+   "params": {
+    "toWine": true
+   },
+   "overlay": {
+    "title": "El primer milagro",
+    "card": {
+     "ref": "Juan 2:9",
+     "text": "«…el maestresala probó el agua hecha vino…»",
+     "at": 1.6
+    }
+   }
+  },
+  {
+   "text": "El Salmo ciento cuatro habla del vino que alegra el corazón del hombre. Y el apóstol Pablo le escribió a Timoteo: ya no bebas agua, sino usa de un poco de vino, por causa de tu estómago.",
+   "preset": "bible",
+   "params": {
+    "left": "SALMOS",
+    "right": "1 TIMOTEO"
+   },
+   "overlay": {
+    "title": "¿La Biblia lo permite?",
+    "card": {
+     "ref": "1 Timoteo 5:23",
+     "text": "«…usa de un poco de vino por causa de tu estómago…»",
+     "at": 3.2
+    }
+   }
+  },
+  {
+   "text": "Pero cuidado. La misma Biblia dice en Efesios cinco: no os embriaguéis con vino, en lo cual hay disolución; antes bien, sed llenos del Espíritu.",
+   "preset": "tablet",
+   "params": {
+    "title": "EFESIOS 5:18",
+    "lines": [
+     "«No os embriaguéis",
+     "con vino, en lo",
+     "cual hay disolución;",
+     "antes bien sed",
+     "llenos del Espíritu.»"
+    ],
+    "red": true
+   },
+   "overlay": {
+    "title": "Pero cuidado…",
+    "accent": "#ff2a3a"
+   }
+  },
+  {
+   "text": "Y Proverbios advierte: el vino es escarnecedor, y la sidra alborotadora; y cualquiera que por ellos yerra, no es sabio.",
+   "preset": "scroll_fire",
+   "params": {
+    "title": "PROVERBIOS 20:1"
+   },
+   "overlay": {
+    "title": "Una advertencia",
+    "card": {
+     "ref": "Proverbios 20:1",
+     "text": "«El vino es escarnecedor, la sidra alborotadora, y cualquiera que por ellos yerra no es sabio.»",
+     "at": 1.0
+    }
+   }
+  },
+  {
+   "text": "Entonces, lo que la Biblia condena claramente es la borrachera, perder el control. No cada gota de vino.",
+   "preset": "two_doors",
+   "params": {
+    "right": "red"
+   },
+   "overlay": {
+    "title": "La clave",
+    "pills": [
+     {
+      "text": "✅ Moderación",
+      "at": 1.2,
+      "y": 1500,
+      "bg": "#1f6f5c",
+      "fg": "#ffffff"
+     },
+     {
+      "text": "❌ Borrachera",
+      "at": 2.0,
+      "y": 1650,
+      "bg": "#7a1c1c",
+      "fg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pero hay algo más. Pablo dice en Romanos catorce: bueno es no beber vino, ni nada en que tu hermano tropiece. Es decir: tu libertad no debe hacer caer a otro.",
+   "preset": "bible",
+   "params": {
+    "left": "ROMANOS",
+    "right": "14",
+    "cover": "#1a2a4a"
+   },
+   "overlay": {
+    "title": "Pero hay algo más",
+    "card": {
+     "ref": "Romanos 14:21",
+     "text": "«Bueno es no comer carne, ni beber vino, ni nada en que tu hermano tropiece…»",
+     "at": 1.6
+    }
+   }
+  },
+  {
+   "text": "Por eso, muchos cristianos eligen no tomar nada: por testimonio, por salud, o porque el alcohol fue un problema en su familia. Y esa decisión también es bíblica.",
+   "preset": "heart",
+   "params": {},
+   "overlay": {
+    "title": "Muchos eligen no tomar",
+    "pills": [
+     {
+      "text": "Testimonio · Salud · Libertad",
+      "at": 2.0,
+      "bg": "#d8a441"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Así que la pregunta no es solo ¿puedo tomar?, sino: ¿me conviene? Como dice Pablo: todas las cosas me son lícitas, mas no todas convienen. ¿El alcohol te controla, o lo controlas tú?",
+   "preset": "drop",
+   "params": {
+    "color": "gold"
+   },
+   "overlay": {
+    "title": "¿Te conviene?",
+    "pills": [
+     {
+      "text": "¿Te controla… o lo controlas tú?",
+      "at": 2.0,
+      "bg": "#ffffff"
+     }
+    ],
+    "card": {
+     "ref": "1 Corintios 6:12",
+     "text": "«Todas las cosas me son lícitas, mas no todas convienen…»",
+     "at": 3.0
+    }
+   }
+  },
+  {
+   "text": "Ahora dime tú: comenta copa, si crees que tomar con moderación no es pecado. O comenta prohibido, si crees que un cristiano no debe tomar nada. Y sígueme para más.",
+   "preset": "light_tunnel",
+   "params": {},
+   "overlay": {
+    "title": "¿Tú qué crees?",
+    "titleSize": 110,
+    "poll": {
+     "a": "🍷 Con moderación",
+     "b": "🚫 Nada de alcohol",
+     "at": 1.0,
+     "footer": "Comenta y sígueme para más"
+    }
+   }
+  }
+ ]
+}
