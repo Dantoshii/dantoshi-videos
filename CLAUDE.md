@@ -1,7 +1,7 @@
 # Dantoshi: producción automática de videos bíblicos
 
 Canal: **Dantoshi** (YouTube Shorts y TikTok). Idioma: español. Público: hispanohablante cristiano y curioso.
-Publicar **2 videos diarios, de lunes a domingo, a las 10:00 y a las 15:00 hora de Nicaragua (America/Managua, UTC-6)**, en YouTube y TikTok, por Buffer. Modo **100 % automático**: el dueño del canal autorizó publicar sin revisión previa.
+Preparar **2 videos diarios, de lunes a domingo, para las 10:00 y las 15:00 hora de Nicaragua (America/Managua, UTC-6)**, en YouTube y TikTok, por Buffer. **Modo con revisión:** los videos se dejan como **borradores** en Buffer; el dueño del canal los revisa y los aprueba él mismo. **Nunca publicar ni programar directamente.**
 
 ## Rutina diaria (la ejecuta la tarea programada)
 1. `bash setup.sh` (instala lo necesario si falta).
@@ -9,13 +9,14 @@ Publicar **2 videos diarios, de lunes a domingo, a las 10:00 y a las 15:00 hora 
 3. Para cada tema, escribir el plan en `planes/AAAA-MM-DD_a.json` (10:00) y `planes/AAAA-MM-DD_b.json` (15:00) con el formato de abajo.
 4. `python pipeline/make_video.py planes/<archivo>.json` → produce `salida/<id>.mp4` y `salida/<id>_preview.jpg`. Revisar la vista previa (leer la imagen): si una escena sale negra, quemada o con texto cortado, corregir el plan y volver a generar.
 5. Subir cada MP4 como archivo de un *release* de GitHub (`gh release create <id> salida/<id>.mp4 --title "<título>" --notes ""` en este repositorio) y usar el enlace de descarga directa `https://github.com/<dueño>/<repo>/releases/download/<id>/<id>.mp4`.
-6. Con el conector de Buffer (organización "My organization"), crear las publicaciones con `mode: customScheduled`, `schedulingType: automatic`:
+6. Con el conector de Buffer (organización "My organization"), crear las publicaciones **como borrador** (`saveToDraft: true`) con `mode: customScheduled` y `schedulingType: automatic`, para que el dueño solo tenga que aprobarlas:
    - YouTube (canal "Dantoshi"): `metadata.youtube = {type: "short", title: <título ≤ 100 caracteres con #Shorts>, categoryId: "27" (Educación), privacy: "public", madeForKids: false}`, `text` = descripción con hashtags.
-   - TikTok (si está conectado): `text` = descripción corta + 5-6 hashtags, `metadata.tiktok.title` = título.
+   - TikTok (canal "d4ikiro"): `text` = descripción corta + 5-6 hashtags, `metadata.tiktok.title` = título.
    - `dueAt`: el mismo día a las `T10:00:00-06:00` y `T15:00:00-06:00`. Si esa hora ya pasó, usar el día siguiente.
    - El plan gratuito permite 10 publicaciones programadas a la vez: programar solo las del día.
 7. Marcar los temas como `"publicado"` con la fecha en `temas.json`, añadir una línea a `registro.md` (fecha, hora, tema, enlaces), y hacer commit + push de `planes/`, `temas.json` y `registro.md` (no subir `salida/` ni `trabajo/`).
-8. Si algo falla (render, Buffer, GitHub), anotarlo en `registro.md` y no publicar un video defectuoso.
+8. Si algo falla (render, Buffer, GitHub), anotarlo en `registro.md` y no dejar en Buffer un video defectuoso.
+9. Terminar con un resumen breve: los 2 temas, los títulos, los enlaces de los videos y la indicación de que están como borradores en Buffer esperando aprobación.
 
 ## Reglas de contenido (lo que funciona en el canal)
 - Datos del canal: lo bíblico rinde más que lo de misterio general; los temas **oscuros o polémicos** (Lucifer, "¿es pecado…?") tienen el doble de likes; el gran problema es que **casi no hay comentarios**.
