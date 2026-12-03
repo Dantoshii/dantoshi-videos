@@ -56,6 +56,7 @@ Preparar **2 videos diarios, de lunes a domingo, para las 10:00 y las 15:00 hora
                "poll": {"a": "🔥 Opción A", "b": "💀 Opción B", "at": 1.0, "footer": "Comenta y sígueme"}}}]}
 ```
 - Escena 1: solo `hook` (+ una pill de bucle abierto). Escenas intermedias: `title` + `card` o `pills`. Última escena: `title` + `poll`.
+- **No superponer:** la `card` ocupa aprox. y=1400-1720. Si una escena lleva `card` y `pills`, pon las pills en `y: 1820` (una sola) o no las uses. Revisa siempre la vista previa buscando textos encimados.
 
 ## Escenas 3D disponibles (`preset` y `params`)
 `ecg` (monitor cardíaco que se apaga) · `tattoo` · `bible` {left, right, lines[], cover:"#hex"} · `bible_flip` {pages[]} · `tablet` {title, lines[] (máx. 7 líneas cortas), red} · `altar_fire` · `law_grace` {scroll} · `temple` · `drop` {color:"gold"|"ink"} · `dark_vs_light` · `heart` · `hourglass` · `dust_spirit` · `crosses` · `clouds_orb` · `abyss` · `tomb_night` · `tomb_open` · `two_doors` {right:"red"} · `sprout` · `trumpet` · `holy_city` · `light_tunnel` {color:"red"} · `garden_tree` {flood} · `angels` {dark} · `goblet` {toWine} · `giant` · `chains` {color:"gold"} · `cave_candle` {appearAt} · `carved_text` {text, size} · `scroll_fire` {title, lines[]}

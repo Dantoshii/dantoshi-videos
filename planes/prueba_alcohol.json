@@ -158,7 +158,8 @@
      {
       "text": "¿Te controla… o lo controlas tú?",
       "at": 2.0,
-      "bg": "#ffffff"
+      "bg": "#ffffff",
+      "y": 1800
      }
     ],
     "card": {
