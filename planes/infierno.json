@@ -1,0 +1,173 @@
+{
+ "id": "infierno",
+ "title": "El INFIERNO no es como te lo contaron 🔥 Esto dice la Biblia #Shorts",
+ "scenes": [
+  {
+   "text": "Lo que te enseñaron sobre el infierno... puede que no sea exactamente lo que dice la Biblia. Y la palabra que usó Jesús tiene un origen escalofriante.",
+   "preset": "tomb_open",
+   "params": {},
+   "overlay": {
+    "hook": {
+     "l1": "EL INFIERNO",
+     "l2": "NO ES COMO TE LO CONTARON",
+     "color": "#ff4a2a",
+     "size": 110
+    },
+    "pills": [
+     {
+      "text": "La palabra que usó Jesús te va a sorprender",
+      "at": 4.0,
+      "bg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "En el Antiguo Testamento, la palabra que aparece es Seol: el lugar de los muertos, buenos y malos por igual. Y casi nunca se habla de fuego.",
+   "preset": "abyss",
+   "params": {},
+   "overlay": {
+    "title": "1. Seol (hebreo)",
+    "pills": [
+     {
+      "text": "El lugar de los muertos",
+      "at": 2.0,
+      "bg": "#d8a441"
+     }
+    ]
+   }
+  },
+  {
+   "text": "En el Nuevo Testamento, en griego, aparece otra palabra: Hades, con un sentido muy parecido. El reino de los muertos.",
+   "preset": "tomb_night",
+   "params": {},
+   "overlay": {
+    "title": "2. Hades (griego)",
+    "pills": [
+     {
+      "text": "El reino de los muertos",
+      "at": 2.0,
+      "bg": "#9fb6ff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pero cuando Jesús habló del castigo, usó una tercera palabra: Gehena. Y Gehena era un lugar real: el valle de Hinom, a las afueras de Jerusalén.",
+   "preset": "crosses",
+   "params": {
+    "top": "#2a0a0a",
+    "bottom": "#c0401a"
+   },
+   "overlay": {
+    "title": "3. Gehena",
+    "pills": [
+     {
+      "text": "El valle de Hinom, junto a Jerusalén",
+      "at": 3.0,
+      "bg": "#7a1c1c",
+      "fg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Allí, en tiempos de reyes infieles, se practicaban rituales terribles para un dios pagano llamado Moloc. Por eso ese valle se convirtió en el símbolo del juicio de Dios.",
+   "preset": "altar_fire",
+   "params": {},
+   "overlay": {
+    "title": "Un lugar maldito",
+    "card": {
+     "ref": "Jeremías 7:31",
+     "text": "«…edificaron los lugares altos de Tofet, que está en el valle del hijo de Hinom…»",
+     "at": 2.5
+    }
+   }
+  },
+  {
+   "text": "Jesús dijo en Marcos nueve: mejor te es entrar en la vida manco, que teniendo dos manos ir al infierno, al fuego que no puede ser apagado.",
+   "preset": "scroll_fire",
+   "params": {
+    "title": "MARCOS 9:43"
+   },
+   "overlay": {
+    "title": "Las palabras de Jesús",
+    "card": {
+     "ref": "Marcos 9:43",
+     "text": "«…ir al infierno, al fuego que no puede ser apagado.»",
+     "at": 2.0
+    }
+   }
+  },
+  {
+   "text": "Y el Apocalipsis habla del lago de fuego, y le da un nombre que da escalofríos: la muerte segunda.",
+   "preset": "carved_text",
+   "params": {
+    "text": "LA MUERTE SEGUNDA",
+    "size": 110
+   },
+   "overlay": {
+    "title": "El lago de fuego",
+    "card": {
+     "ref": "Apocalipsis 20:14",
+     "text": "«…Esta es la muerte segunda.»",
+     "at": 2.4
+    }
+   }
+  },
+  {
+   "text": "Aquí los cristianos no coinciden. Muchos creen en un castigo eterno y consciente, por Mateo veinticinco: irán éstos al castigo eterno, y los justos a la vida eterna.",
+   "preset": "chains",
+   "params": {},
+   "overlay": {
+    "title": "Postura 1: castigo eterno",
+    "card": {
+     "ref": "Mateo 25:46",
+     "text": "«E irán éstos al castigo eterno, y los justos a la vida eterna.»",
+     "at": 2.4
+    }
+   }
+  },
+  {
+   "text": "Otros creen que el final es la destrucción total, por Mateo diez: temed más bien a aquel que puede destruir el alma y el cuerpo en el infierno.",
+   "preset": "dust_spirit",
+   "params": {},
+   "overlay": {
+    "title": "Postura 2: destrucción",
+    "card": {
+     "ref": "Mateo 10:28",
+     "text": "«…temed más bien a aquel que puede destruir el alma y el cuerpo en el infierno.»",
+     "at": 2.4
+    }
+   }
+  },
+  {
+   "text": "Pero en algo, todos coinciden: es real, y es serio. Y la buena noticia es que Dios no quiere que nadie se pierda. Segunda de Pedro, tres, nueve.",
+   "preset": "light_tunnel",
+   "params": {},
+   "overlay": {
+    "title": "En algo todos coinciden",
+    "card": {
+     "ref": "2 Pedro 3:9",
+     "text": "«…no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento.»",
+     "at": 3.0
+    }
+   }
+  },
+  {
+   "text": "Ahora dime tú: comenta fuego, si crees que es un castigo eterno. O comenta calavera, si crees que es la destrucción final. Y sígueme para la próxima parte.",
+   "preset": "abyss",
+   "params": {},
+   "overlay": {
+    "title": "¿Tú qué crees?",
+    "titleSize": 110,
+    "poll": {
+     "a": "🔥 Castigo eterno",
+     "b": "💀 Destrucción final",
+     "at": 1.0,
+     "footer": "Comenta y sígueme para más"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "nefilim",
+ "title": "Los NEFILIM: los gigantes de la Biblia 😳 #Shorts",
+ "scenes": [
+  {
+   "text": "La Biblia dice que hubo gigantes en la Tierra... y según una interpretación muy antigua, sus padres no eran humanos. Lo que pasó después, cambió la historia.",
+   "preset": "giant",
+   "params": {},
+   "overlay": {
+    "hook": {
+     "l1": "GIGANTES",
+     "l2": "EN LA BIBLIA 😳",
+     "color": "#ffb040"
+    },
+    "pills": [
+     {
+      "text": "Y sus padres… no eran humanos",
+      "at": 3.6,
+      "bg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Génesis seis dice: viendo los hijos de Dios que las hijas de los hombres eran hermosas, tomaron para sí mujeres, escogiendo entre todas.",
+   "preset": "bible",
+   "params": {
+    "left": "GÉNESIS",
+    "right": "6"
+   },
+   "overlay": {
+    "title": "Génesis 6",
+    "card": {
+     "ref": "Génesis 6:2",
+     "text": "«…viendo los hijos de Dios que las hijas de los hombres eran hermosas, tomaron para sí mujeres…»",
+     "at": 1.6
+    }
+   }
+  },
+  {
+   "text": "Y añade: había gigantes en la tierra en aquellos días. En hebreo, la palabra es Nefilim.",
+   "preset": "carved_text",
+   "params": {
+    "text": "NEFILIM",
+    "size": 220
+   },
+   "overlay": {
+    "title": "Los Nefilim",
+    "card": {
+     "ref": "Génesis 6:4",
+     "text": "«Había gigantes en la tierra en aquellos días…»",
+     "at": 2.4
+    }
+   }
+  },
+  {
+   "text": "Pero, ¿quiénes eran esos hijos de Dios? Aquí hay tres teorías, y cada una cambia por completo la historia.",
+   "preset": "two_doors",
+   "params": {},
+   "overlay": {
+    "title": "Tres teorías",
+    "pills": [
+     {
+      "text": "¿Quiénes eran los hijos de Dios?",
+      "at": 1.6,
+      "bg": "#d8a441"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Primera: eran ángeles caídos. Así lo creían muchos judíos antiguos, y el libro de Enoc lo cuenta con detalle. Judas también habla de ángeles que no guardaron su dignidad.",
+   "preset": "angels",
+   "params": {
+    "dark": true
+   },
+   "overlay": {
+    "title": "Teoría 1: ángeles caídos",
+    "card": {
+     "ref": "Judas 6",
+     "text": "«…los ángeles que no guardaron su dignidad, sino que abandonaron su propia morada…»",
+     "at": 3.4
+    }
+   }
+  },
+  {
+   "text": "Segunda: eran los descendientes de Set, el hijo justo de Adán, que se mezclaron con la descendencia de Caín.",
+   "preset": "dark_vs_light",
+   "params": {},
+   "overlay": {
+    "title": "Teoría 2: Set y Caín",
+    "pills": [
+     {
+      "text": "Linaje de Set ✝️ + linaje de Caín",
+      "at": 2.2,
+      "bg": "#ffffff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Y tercera: eran reyes y hombres poderosos de la antigüedad, que se hacían llamar hijos de los dioses.",
+   "preset": "temple",
+   "params": {},
+   "overlay": {
+    "title": "Teoría 3: reyes poderosos",
+    "pills": [
+     {
+      "text": "Gobernantes que se creían dioses",
+      "at": 2.0,
+      "bg": "#d8a441"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Lo curioso es que los gigantes vuelven a aparecer. En Números trece, los espías de Israel dicen: vimos allí gigantes, y éramos nosotros, a nuestro parecer, como langostas.",
+   "preset": "giant",
+   "params": {},
+   "overlay": {
+    "title": "Vuelven a aparecer",
+    "card": {
+     "ref": "Números 13:33",
+     "text": "«…vimos allí gigantes… y éramos nosotros, a nuestro parecer, como langostas…»",
+     "at": 3.0
+    }
+   }
+  },
+  {
+   "text": "Y siglos después aparece Goliat, que según el texto hebreo medía seis codos y un palmo: casi tres metros de altura.",
+   "preset": "carved_text",
+   "params": {
+    "text": "≈ 2,9 m",
+    "size": 240
+   },
+   "overlay": {
+    "title": "Goliat",
+    "card": {
+     "ref": "1 Samuel 17:4",
+     "text": "«…Goliat, de Gat, y tenía de altura seis codos y un palmo.»",
+     "at": 2.4
+    }
+   }
+  },
+  {
+   "text": "Y no fue el único. Deuteronomio menciona a Og, rey de Basán, el último de los gigantes. Su cama de hierro medía nueve codos de largo: unos cuatro metros.",
+   "preset": "carved_text",
+   "params": {
+    "text": "OG",
+    "size": 300
+   },
+   "overlay": {
+    "title": "Og, rey de Basán",
+    "card": {
+     "ref": "Deuteronomio 3:11",
+     "text": "«…su cama, una cama de hierro… la longitud de ella es de nueve codos…»",
+     "at": 3.0
+    }
+   }
+  },
+  {
+   "text": "Ahora dime tú: comenta ángel, si crees que eran hijos de ángeles caídos. O comenta persona, si crees que eran humanos. Y sígueme para más misterios de la Biblia.",
+   "preset": "giant",
+   "params": {},
+   "overlay": {
+    "title": "¿Tú qué crees?",
+    "titleSize": 110,
+    "poll": {
+     "a": "👼 Hijos de ángeles",
+     "b": "👤 Eran humanos",
+     "at": 1.0,
+     "footer": "Comenta y sígueme para más"
+    }
+   }
+  }
+ ]
+}
