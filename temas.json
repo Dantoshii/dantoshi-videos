@@ -1,46 +1,293 @@
 {
  "nota": "Banco de temas para Dantoshi. Cada día la rutina toma los 2 primeros con estado 'pendiente', los produce y los marca 'publicado'. Se pueden agregar temas nuevos al final.",
  "temas": [
-  {"id": "alcohol", "tema": "¿Es pecado tomar alcohol?", "serie": "¿Es pecado…?", "estado": "pendiente", "claves": "Juan 2 (Caná), Salmo 104:15, 1 Timoteo 5:23, Efesios 5:18, Proverbios 20:1, Romanos 14:21, 1 Corintios 6:12"},
-  {"id": "infierno", "tema": "El infierno: lo que dice realmente la Biblia", "serie": "Después de la muerte", "estado": "pendiente", "claves": "Seol, Hades, Gehena (valle de Hinom, 2 Reyes 23:10, Jeremías 7:31), Marcos 9:43, Apocalipsis 20:14, Mateo 25:46, Mateo 10:28; dos posturas: castigo eterno vs destrucción"},
-  {"id": "nefilim", "tema": "Los Nefilim: los gigantes de la Biblia", "serie": "El lado oscuro de la Biblia", "estado": "pendiente", "claves": "Génesis 6:1-4, Números 13:33, 1 Samuel 17:4 (Goliat seis codos y un palmo), Judas 6; tres teorías: ángeles caídos (Libro de Enoc), descendientes de Set, reyes"},
-  {"id": "pecado_imperdonable", "tema": "El pecado que no tiene perdón", "serie": "¿Es pecado…?", "estado": "pendiente", "claves": "Mateo 12:22-32, Marcos 3:28-30, 1 Juan 1:9; contexto: atribuir al diablo la obra del Espíritu; si te preocupa, sigues a tiempo"},
-  {"id": "endor", "tema": "La médium de Endor: un rey que habló con un difunto", "serie": "El lado oscuro de la Biblia", "estado": "pendiente", "claves": "1 Samuel 28:3-19, 1 Samuel 31:6, 1 Crónicas 10:13; debate: ¿era Samuel o un engaño?"},
-  {"id": "angeles_caidos", "tema": "Los ángeles caídos: ¿dónde están hoy?", "serie": "Lucifer", "estado": "pendiente", "claves": "Apocalipsis 12:9, 2 Pedro 2:4 (Tártaro), Judas 6, Efesios 6:12, Colosenses 2:15"},
-  {"id": "666", "tema": "El 666: lo que significa de verdad", "serie": "Profecías", "estado": "pendiente", "claves": "Apocalipsis 13:16-18; gematría Nerón César = 666; variante 616 en manuscritos antiguos; interpretaciones: Nerón, futuro, símbolo"},
-  {"id": "rapto", "tema": "El rapto: ¿desapareceremos de repente?", "serie": "Profecías", "estado": "pendiente", "claves": "1 Tesalonicenses 4:16-17, 1 Corintios 15:51-52, Mateo 24:40-41; posturas pre, medio y postribulación"},
-  {"id": "mascotas_cielo", "tema": "¿Las mascotas van al cielo?", "serie": "Después de la muerte", "estado": "pendiente", "claves": "Eclesiastés 3:19-21, Isaías 11:6-9, Romanos 8:19-21, Apocalipsis 5:13; la Biblia no lo dice directamente; esperanza de la creación renovada"},
-  {"id": "demonios", "tema": "¿Qué son los demonios según la Biblia?", "serie": "El lado oscuro de la Biblia", "estado": "pendiente", "claves": "Marcos 5:1-13 (Legión), Lucas 10:17-20, Santiago 2:19, Efesios 6:11-12; Jesús tiene autoridad sobre ellos"},
-  {"id": "como_era_jesus", "tema": "¿Cómo era Jesús físicamente?", "serie": "Lo que no te contaron", "estado": "pendiente", "claves": "Isaías 53:2 (sin atractivo para que le deseemos), judío de Galilea del siglo I, carpintero (Marcos 6:3), la Biblia no lo describe; Apocalipsis 1:14-16 visión glorificada"},
-  {"id": "arca_alianza", "tema": "El Arca de la Alianza: ¿dónde está hoy?", "serie": "Misterios bíblicos", "estado": "pendiente", "claves": "Éxodo 25:10-22, 2 Samuel 6:6-7 (Uza), 2 Macabeos 2:4-8 (Jeremías la escondió, tradición), Etiopía (Aksum) tradición, Apocalipsis 11:19"},
-  {"id": "sufrimiento", "tema": "Si Dios es bueno, ¿por qué existe el sufrimiento?", "serie": "Preguntas difíciles", "estado": "pendiente", "claves": "Job 1-2 y 38, Romanos 8:18 y 8:28, Génesis 3, Juan 16:33, 2 Corintios 4:17, Apocalipsis 21:4"},
-  {"id": "matusalen", "tema": "Matusalén: ¿cómo vivió 969 años?", "serie": "Misterios bíblicos", "estado": "pendiente", "claves": "Génesis 5:27, Génesis 6:3 (120 años), Salmo 90:10; teorías: literal, simbólica, cambios tras el diluvio"},
-  {"id": "jonas", "tema": "Jonás: tres días dentro de un gran pez", "serie": "Historias imposibles", "estado": "pendiente", "claves": "Jonás 1-2, Mateo 12:40 (señal de Jonás), Nínive se arrepintió (Jonás 3)"},
-  {"id": "sodoma", "tema": "Sodoma y Gomorra: ¿qué pasó realmente?", "serie": "Historias imposibles", "estado": "pendiente", "claves": "Génesis 18-19, la esposa de Lot (estatua de sal, Lucas 17:32), Ezequiel 16:49-50 (soberbia, no ayudaban al pobre), Tall el-Hammam (teoría de explosión de meteorito, debatida)"},
-  {"id": "mar_rojo", "tema": "El mar Rojo se abrió: ¿milagro o fenómeno?", "serie": "Historias imposibles", "estado": "pendiente", "claves": "Éxodo 14:21-22, viento recio del oriente toda la noche, Yam Suf (mar de juncos), estudio de 'wind setdown' (2010)"},
-  {"id": "diezmo", "tema": "¿Es obligatorio dar el diezmo?", "serie": "¿Es pecado…?", "estado": "pendiente", "claves": "Génesis 14:20, Malaquías 3:10, Mateo 23:23, 2 Corintios 9:7 (dador alegre), Hechos 4:32-35; posturas"},
-  {"id": "juramentos", "tema": "¿Es pecado jurar por Dios?", "serie": "¿Es pecado…?", "estado": "pendiente", "claves": "Mateo 5:33-37, Santiago 5:12, Éxodo 20:7, Hebreos 6:16"},
-  {"id": "musica_secular", "tema": "¿Es pecado escuchar música no cristiana?", "serie": "¿Es pecado…?", "estado": "pendiente", "claves": "Filipenses 4:8, 1 Corintios 10:23 y 10:31, Colosenses 3:16, Romanos 14:23; contenido vs. género"},
-  {"id": "sueños", "tema": "¿Dios habla en sueños?", "serie": "Lo sobrenatural", "estado": "pendiente", "claves": "Génesis 37 y 41 (José), Daniel 2, Mateo 1:20 y 2:13, Joel 2:28, Hechos 2:17; también advertencia Jeremías 23:25-32"},
-  {"id": "angel_destructor", "tema": "El ángel que derrotó a un ejército en una noche", "serie": "El lado oscuro de la Biblia", "estado": "pendiente", "claves": "2 Reyes 19:35 (185.000 asirios), Isaías 37:36, Senaquerib; prisma de Senaquerib no menciona tomar Jerusalén"},
-  {"id": "lilit", "tema": "Lilit: ¿la primera esposa de Adán?", "serie": "Mitos vs Biblia", "estado": "pendiente", "claves": "No está en la Biblia como esposa; Isaías 34:14 (lilit: criatura nocturna); leyenda del Alfabeto de Ben Sira (siglo VIII-X d.C.)"},
-  {"id": "enoc", "tema": "Enoc: el hombre que nunca murió", "serie": "Misterios bíblicos", "estado": "pendiente", "claves": "Génesis 5:24, Hebreos 11:5, Judas 14-15 cita a Enoc; Elías también (2 Reyes 2:11)"},
-  {"id": "elias_carro", "tema": "Elías y el carro de fuego", "serie": "Historias imposibles", "estado": "pendiente", "claves": "2 Reyes 2:11, Malaquías 4:5, Mateo 17:3 (transfiguración), Juan el Bautista (Mateo 11:14)"},
-  {"id": "plagas", "tema": "Las 10 plagas de Egipto en orden", "serie": "Historias imposibles", "estado": "pendiente", "claves": "Éxodo 7-12; agua en sangre, ranas, piojos, moscas, ganado, úlceras, granizo, langostas, tinieblas, primogénitos (decir 'la última plaga' sin detalles gráficos)"},
-  {"id": "estrella_belen", "tema": "¿Qué era la estrella de Belén?", "serie": "Misterios bíblicos", "estado": "pendiente", "claves": "Mateo 2:1-12; teorías: conjunción Júpiter-Saturno (7 a.C.), cometa, nova, milagro"},
-  {"id": "judas", "tema": "Judas: ¿por qué traicionó a Jesús?", "serie": "Personajes oscuros", "estado": "pendiente", "claves": "Mateo 26:14-16 (30 piezas de plata), Juan 12:6 (ladrón), Lucas 22:3 (entró Satanás), Mateo 27:3-5 (se arrepintió; decir 'terminó su vida trágicamente' sin detalles)"},
-  {"id": "cain_marca", "tema": "La marca de Caín: ¿qué era?", "serie": "Personajes oscuros", "estado": "pendiente", "claves": "Génesis 4:1-16, Génesis 4:15; la Biblia no dice qué era; mitos sin base"},
-  {"id": "goliat", "tema": "Goliat: ¿qué tan alto era realmente?", "serie": "Historias imposibles", "estado": "pendiente", "claves": "1 Samuel 17:4 (seis codos y un palmo ~2,9 m en texto masorético; cuatro codos y un palmo ~2 m en Septuaginta y Qumrán), armadura de 5.000 siclos"},
-  {"id": "septimo_dia", "tema": "¿Sábado o domingo? El día de reposo", "serie": "Preguntas difíciles", "estado": "pendiente", "claves": "Éxodo 20:8-11, Hechos 20:7, 1 Corintios 16:2, Colosenses 2:16, Romanos 14:5"},
-  {"id": "maldiciones", "tema": "¿Existen las maldiciones generacionales?", "serie": "Lo sobrenatural", "estado": "pendiente", "claves": "Éxodo 20:5, Ezequiel 18:20, Gálatas 3:13, 2 Corintios 5:17"},
-  {"id": "pecado_original", "tema": "¿Qué fue realmente el fruto prohibido?", "serie": "Mitos vs Biblia", "estado": "pendiente", "claves": "Génesis 2:17 y 3:6; la Biblia no dice manzana; confusión latina malum (mal/manzana); higuera (Génesis 3:7)"},
-  {"id": "angel_guarda", "tema": "¿Tienes un ángel de la guarda?", "serie": "Lo sobrenatural", "estado": "pendiente", "claves": "Mateo 18:10, Salmo 91:11, Hebreos 1:14, Hechos 12:15"},
-  {"id": "fin_mundo", "tema": "¿Cuándo será el fin del mundo según la Biblia?", "serie": "Profecías", "estado": "pendiente", "claves": "Mateo 24:36 (nadie sabe el día ni la hora), Mateo 24:6-14 (señales), 2 Pedro 3:10, Apocalipsis 21:1"},
-  {"id": "anticristo", "tema": "¿Quién es el anticristo?", "serie": "Profecías", "estado": "pendiente", "claves": "1 Juan 2:18 y 2:22, 2 Tesalonicenses 2:3-4 (hombre de pecado), Apocalipsis 13; 'muchos anticristos'"},
-  {"id": "tumba_vacia", "tema": "La tumba vacía: ¿qué pasó el tercer día?", "serie": "Lo que no te contaron", "estado": "pendiente", "claves": "Mateo 28, Juan 20, 1 Corintios 15:3-8 (más de 500 testigos), soldados sobornados (Mateo 28:11-15)"},
-  {"id": "maria_magdalena", "tema": "María Magdalena: lo que la Biblia NO dice", "serie": "Mitos vs Biblia", "estado": "pendiente", "claves": "Lucas 8:2 (siete demonios), primera testigo (Juan 20:11-18); la idea de 'pecadora' viene de un sermón de Gregorio Magno (591), no de la Biblia"},
-  {"id": "reyes_magos", "tema": "Los Reyes Magos: ¿eran tres? ¿eran reyes?", "serie": "Mitos vs Biblia", "estado": "pendiente", "claves": "Mateo 2:1-12: magos de oriente, tres regalos (no dice tres personas), llegaron a una casa (2:11), nombres por tradición"},
-  {"id": "salomon", "tema": "Salomón: el hombre más sabio que terminó mal", "serie": "Personajes oscuros", "estado": "pendiente", "claves": "1 Reyes 3:12, 1 Reyes 10, 1 Reyes 11:1-11 (700 esposas, 300 concubinas, su corazón se desvió)"},
-  {"id": "sanson", "tema": "Sansón: la fuerza que perdió por un secreto", "serie": "Historias imposibles", "estado": "pendiente", "claves": "Jueces 13-16, nazareo, Dalila, columnas del templo de Dagón (narrar sin detalles gráficos)"}
+  {
+   "id": "alcohol",
+   "tema": "¿Es pecado tomar alcohol?",
+   "serie": "¿Es pecado…?",
+   "estado": "publicado",
+   "claves": "Juan 2 (Caná), Salmo 104:15, 1 Timoteo 5:23, Efesios 5:18, Proverbios 20:1, Romanos 14:21, 1 Corintios 6:12",
+   "fecha": "2026-12-03 (prueba manual)"
+  },
+  {
+   "id": "infierno",
+   "tema": "El infierno: lo que dice realmente la Biblia",
+   "serie": "Después de la muerte",
+   "estado": "pendiente",
+   "claves": "Seol, Hades, Gehena (valle de Hinom, 2 Reyes 23:10, Jeremías 7:31), Marcos 9:43, Apocalipsis 20:14, Mateo 25:46, Mateo 10:28; dos posturas: castigo eterno vs destrucción"
+  },
+  {
+   "id": "nefilim",
+   "tema": "Los Nefilim: los gigantes de la Biblia",
+   "serie": "El lado oscuro de la Biblia",
+   "estado": "pendiente",
+   "claves": "Génesis 6:1-4, Números 13:33, 1 Samuel 17:4 (Goliat seis codos y un palmo), Judas 6; tres teorías: ángeles caídos (Libro de Enoc), descendientes de Set, reyes"
+  },
+  {
+   "id": "pecado_imperdonable",
+   "tema": "El pecado que no tiene perdón",
+   "serie": "¿Es pecado…?",
+   "estado": "pendiente",
+   "claves": "Mateo 12:22-32, Marcos 3:28-30, 1 Juan 1:9; contexto: atribuir al diablo la obra del Espíritu; si te preocupa, sigues a tiempo"
+  },
+  {
+   "id": "endor",
+   "tema": "La médium de Endor: un rey que habló con un difunto",
+   "serie": "El lado oscuro de la Biblia",
+   "estado": "pendiente",
+   "claves": "1 Samuel 28:3-19, 1 Samuel 31:6, 1 Crónicas 10:13; debate: ¿era Samuel o un engaño?"
+  },
+  {
+   "id": "angeles_caidos",
+   "tema": "Los ángeles caídos: ¿dónde están hoy?",
+   "serie": "Lucifer",
+   "estado": "pendiente",
+   "claves": "Apocalipsis 12:9, 2 Pedro 2:4 (Tártaro), Judas 6, Efesios 6:12, Colosenses 2:15"
+  },
+  {
+   "id": "666",
+   "tema": "El 666: lo que significa de verdad",
+   "serie": "Profecías",
+   "estado": "pendiente",
+   "claves": "Apocalipsis 13:16-18; gematría Nerón César = 666; variante 616 en manuscritos antiguos; interpretaciones: Nerón, futuro, símbolo"
+  },
+  {
+   "id": "rapto",
+   "tema": "El rapto: ¿desapareceremos de repente?",
+   "serie": "Profecías",
+   "estado": "pendiente",
+   "claves": "1 Tesalonicenses 4:16-17, 1 Corintios 15:51-52, Mateo 24:40-41; posturas pre, medio y postribulación"
+  },
+  {
+   "id": "mascotas_cielo",
+   "tema": "¿Las mascotas van al cielo?",
+   "serie": "Después de la muerte",
+   "estado": "pendiente",
+   "claves": "Eclesiastés 3:19-21, Isaías 11:6-9, Romanos 8:19-21, Apocalipsis 5:13; la Biblia no lo dice directamente; esperanza de la creación renovada"
+  },
+  {
+   "id": "demonios",
+   "tema": "¿Qué son los demonios según la Biblia?",
+   "serie": "El lado oscuro de la Biblia",
+   "estado": "pendiente",
+   "claves": "Marcos 5:1-13 (Legión), Lucas 10:17-20, Santiago 2:19, Efesios 6:11-12; Jesús tiene autoridad sobre ellos"
+  },
+  {
+   "id": "como_era_jesus",
+   "tema": "¿Cómo era Jesús físicamente?",
+   "serie": "Lo que no te contaron",
+   "estado": "pendiente",
+   "claves": "Isaías 53:2 (sin atractivo para que le deseemos), judío de Galilea del siglo I, carpintero (Marcos 6:3), la Biblia no lo describe; Apocalipsis 1:14-16 visión glorificada"
+  },
+  {
+   "id": "arca_alianza",
+   "tema": "El Arca de la Alianza: ¿dónde está hoy?",
+   "serie": "Misterios bíblicos",
+   "estado": "pendiente",
+   "claves": "Éxodo 25:10-22, 2 Samuel 6:6-7 (Uza), 2 Macabeos 2:4-8 (Jeremías la escondió, tradición), Etiopía (Aksum) tradición, Apocalipsis 11:19"
+  },
+  {
+   "id": "sufrimiento",
+   "tema": "Si Dios es bueno, ¿por qué existe el sufrimiento?",
+   "serie": "Preguntas difíciles",
+   "estado": "pendiente",
+   "claves": "Job 1-2 y 38, Romanos 8:18 y 8:28, Génesis 3, Juan 16:33, 2 Corintios 4:17, Apocalipsis 21:4"
+  },
+  {
+   "id": "matusalen",
+   "tema": "Matusalén: ¿cómo vivió 969 años?",
+   "serie": "Misterios bíblicos",
+   "estado": "pendiente",
+   "claves": "Génesis 5:27, Génesis 6:3 (120 años), Salmo 90:10; teorías: literal, simbólica, cambios tras el diluvio"
+  },
+  {
+   "id": "jonas",
+   "tema": "Jonás: tres días dentro de un gran pez",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "Jonás 1-2, Mateo 12:40 (señal de Jonás), Nínive se arrepintió (Jonás 3)"
+  },
+  {
+   "id": "sodoma",
+   "tema": "Sodoma y Gomorra: ¿qué pasó realmente?",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "Génesis 18-19, la esposa de Lot (estatua de sal, Lucas 17:32), Ezequiel 16:49-50 (soberbia, no ayudaban al pobre), Tall el-Hammam (teoría de explosión de meteorito, debatida)"
+  },
+  {
+   "id": "mar_rojo",
+   "tema": "El mar Rojo se abrió: ¿milagro o fenómeno?",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "Éxodo 14:21-22, viento recio del oriente toda la noche, Yam Suf (mar de juncos), estudio de 'wind setdown' (2010)"
+  },
+  {
+   "id": "diezmo",
+   "tema": "¿Es obligatorio dar el diezmo?",
+   "serie": "¿Es pecado…?",
+   "estado": "pendiente",
+   "claves": "Génesis 14:20, Malaquías 3:10, Mateo 23:23, 2 Corintios 9:7 (dador alegre), Hechos 4:32-35; posturas"
+  },
+  {
+   "id": "juramentos",
+   "tema": "¿Es pecado jurar por Dios?",
+   "serie": "¿Es pecado…?",
+   "estado": "pendiente",
+   "claves": "Mateo 5:33-37, Santiago 5:12, Éxodo 20:7, Hebreos 6:16"
+  },
+  {
+   "id": "musica_secular",
+   "tema": "¿Es pecado escuchar música no cristiana?",
+   "serie": "¿Es pecado…?",
+   "estado": "pendiente",
+   "claves": "Filipenses 4:8, 1 Corintios 10:23 y 10:31, Colosenses 3:16, Romanos 14:23; contenido vs. género"
+  },
+  {
+   "id": "sueños",
+   "tema": "¿Dios habla en sueños?",
+   "serie": "Lo sobrenatural",
+   "estado": "pendiente",
+   "claves": "Génesis 37 y 41 (José), Daniel 2, Mateo 1:20 y 2:13, Joel 2:28, Hechos 2:17; también advertencia Jeremías 23:25-32"
+  },
+  {
+   "id": "angel_destructor",
+   "tema": "El ángel que derrotó a un ejército en una noche",
+   "serie": "El lado oscuro de la Biblia",
+   "estado": "pendiente",
+   "claves": "2 Reyes 19:35 (185.000 asirios), Isaías 37:36, Senaquerib; prisma de Senaquerib no menciona tomar Jerusalén"
+  },
+  {
+   "id": "lilit",
+   "tema": "Lilit: ¿la primera esposa de Adán?",
+   "serie": "Mitos vs Biblia",
+   "estado": "pendiente",
+   "claves": "No está en la Biblia como esposa; Isaías 34:14 (lilit: criatura nocturna); leyenda del Alfabeto de Ben Sira (siglo VIII-X d.C.)"
+  },
+  {
+   "id": "enoc",
+   "tema": "Enoc: el hombre que nunca murió",
+   "serie": "Misterios bíblicos",
+   "estado": "pendiente",
+   "claves": "Génesis 5:24, Hebreos 11:5, Judas 14-15 cita a Enoc; Elías también (2 Reyes 2:11)"
+  },
+  {
+   "id": "elias_carro",
+   "tema": "Elías y el carro de fuego",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "2 Reyes 2:11, Malaquías 4:5, Mateo 17:3 (transfiguración), Juan el Bautista (Mateo 11:14)"
+  },
+  {
+   "id": "plagas",
+   "tema": "Las 10 plagas de Egipto en orden",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "Éxodo 7-12; agua en sangre, ranas, piojos, moscas, ganado, úlceras, granizo, langostas, tinieblas, primogénitos (decir 'la última plaga' sin detalles gráficos)"
+  },
+  {
+   "id": "estrella_belen",
+   "tema": "¿Qué era la estrella de Belén?",
+   "serie": "Misterios bíblicos",
+   "estado": "pendiente",
+   "claves": "Mateo 2:1-12; teorías: conjunción Júpiter-Saturno (7 a.C.), cometa, nova, milagro"
+  },
+  {
+   "id": "judas",
+   "tema": "Judas: ¿por qué traicionó a Jesús?",
+   "serie": "Personajes oscuros",
+   "estado": "pendiente",
+   "claves": "Mateo 26:14-16 (30 piezas de plata), Juan 12:6 (ladrón), Lucas 22:3 (entró Satanás), Mateo 27:3-5 (se arrepintió; decir 'terminó su vida trágicamente' sin detalles)"
+  },
+  {
+   "id": "cain_marca",
+   "tema": "La marca de Caín: ¿qué era?",
+   "serie": "Personajes oscuros",
+   "estado": "pendiente",
+   "claves": "Génesis 4:1-16, Génesis 4:15; la Biblia no dice qué era; mitos sin base"
+  },
+  {
+   "id": "goliat",
+   "tema": "Goliat: ¿qué tan alto era realmente?",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "1 Samuel 17:4 (seis codos y un palmo ~2,9 m en texto masorético; cuatro codos y un palmo ~2 m en Septuaginta y Qumrán), armadura de 5.000 siclos"
+  },
+  {
+   "id": "septimo_dia",
+   "tema": "¿Sábado o domingo? El día de reposo",
+   "serie": "Preguntas difíciles",
+   "estado": "pendiente",
+   "claves": "Éxodo 20:8-11, Hechos 20:7, 1 Corintios 16:2, Colosenses 2:16, Romanos 14:5"
+  },
+  {
+   "id": "maldiciones",
+   "tema": "¿Existen las maldiciones generacionales?",
+   "serie": "Lo sobrenatural",
+   "estado": "pendiente",
+   "claves": "Éxodo 20:5, Ezequiel 18:20, Gálatas 3:13, 2 Corintios 5:17"
+  },
+  {
+   "id": "pecado_original",
+   "tema": "¿Qué fue realmente el fruto prohibido?",
+   "serie": "Mitos vs Biblia",
+   "estado": "pendiente",
+   "claves": "Génesis 2:17 y 3:6; la Biblia no dice manzana; confusión latina malum (mal/manzana); higuera (Génesis 3:7)"
+  },
+  {
+   "id": "angel_guarda",
+   "tema": "¿Tienes un ángel de la guarda?",
+   "serie": "Lo sobrenatural",
+   "estado": "pendiente",
+   "claves": "Mateo 18:10, Salmo 91:11, Hebreos 1:14, Hechos 12:15"
+  },
+  {
+   "id": "fin_mundo",
+   "tema": "¿Cuándo será el fin del mundo según la Biblia?",
+   "serie": "Profecías",
+   "estado": "pendiente",
+   "claves": "Mateo 24:36 (nadie sabe el día ni la hora), Mateo 24:6-14 (señales), 2 Pedro 3:10, Apocalipsis 21:1"
+  },
+  {
+   "id": "anticristo",
+   "tema": "¿Quién es el anticristo?",
+   "serie": "Profecías",
+   "estado": "pendiente",
+   "claves": "1 Juan 2:18 y 2:22, 2 Tesalonicenses 2:3-4 (hombre de pecado), Apocalipsis 13; 'muchos anticristos'"
+  },
+  {
+   "id": "tumba_vacia",
+   "tema": "La tumba vacía: ¿qué pasó el tercer día?",
+   "serie": "Lo que no te contaron",
+   "estado": "pendiente",
+   "claves": "Mateo 28, Juan 20, 1 Corintios 15:3-8 (más de 500 testigos), soldados sobornados (Mateo 28:11-15)"
+  },
+  {
+   "id": "maria_magdalena",
+   "tema": "María Magdalena: lo que la Biblia NO dice",
+   "serie": "Mitos vs Biblia",
+   "estado": "pendiente",
+   "claves": "Lucas 8:2 (siete demonios), primera testigo (Juan 20:11-18); la idea de 'pecadora' viene de un sermón de Gregorio Magno (591), no de la Biblia"
+  },
+  {
+   "id": "reyes_magos",
+   "tema": "Los Reyes Magos: ¿eran tres? ¿eran reyes?",
+   "serie": "Mitos vs Biblia",
+   "estado": "pendiente",
+   "claves": "Mateo 2:1-12: magos de oriente, tres regalos (no dice tres personas), llegaron a una casa (2:11), nombres por tradición"
+  },
+  {
+   "id": "salomon",
+   "tema": "Salomón: el hombre más sabio que terminó mal",
+   "serie": "Personajes oscuros",
+   "estado": "pendiente",
+   "claves": "1 Reyes 3:12, 1 Reyes 10, 1 Reyes 11:1-11 (700 esposas, 300 concubinas, su corazón se desvió)"
+  },
+  {
+   "id": "sanson",
+   "tema": "Sansón: la fuerza que perdió por un secreto",
+   "serie": "Historias imposibles",
+   "estado": "pendiente",
+   "claves": "Jueces 13-16, nazareo, Dalila, columnas del templo de Dagón (narrar sin detalles gráficos)"
+  }
  ]
 }
