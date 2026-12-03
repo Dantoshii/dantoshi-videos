@@ -58,6 +58,12 @@ Preparar **2 videos diarios, de lunes a domingo, para las 10:00 y las 15:00 hora
 - Escena 1: solo `hook` (+ una pill de bucle abierto). Escenas intermedias: `title` + `card` o `pills`. Última escena: `title` + `poll`.
 - **No superponer:** la `card` ocupa aprox. y=1400-1720. Si una escena lleva `card` y `pills`, pon las pills en `y: 1820` (una sola) o no las uses. Revisa siempre la vista previa buscando textos encimados.
 
+## Personajes (pedido del dueño: usarlos SIEMPRE)
+Cada video debe dramatizar la historia con personajes 3D en al menos la mitad de las escenas, variando escenarios y planos.
+`characters` {bg:"desert"|"night"|"temple"|"cave"|"sky"|"fire", cam:"wide"|"close"|"pan"|"orbit"|"low", focus:índice, fx:"smoke"|"fire"|"motes",
+ cast:[{x, z, ry, look:{robe:"#hex", skin:"#hex", hair:"#hex", beard:true|false, head:"turban"|"hood"|"crown", halo, staff, ghost, scale}, action:"idle"|"talk"|"point"|"raise"|"pray"|"kneel"|"shock"|"heal"|"sad"|"angry", actionAt, before, walkTo:[x,z], walkAt, walkDur, appearAt}]}
+- Ejemplo de reparto: Jesús {robe:"#e8e4d8", hair:"#4a2e1a", halo:true}; fariseo {robe:"#2a2a3a", head:"turban"}; rey {head:"crown"}; mujer {beard:false, head:"hood"}; difunto o aparición {ghost:true, hair:"#e8e8f0"}.
+
 ## Escenas 3D disponibles (`preset` y `params`)
 `ecg` (monitor cardíaco que se apaga) · `tattoo` · `bible` {left, right, lines[], cover:"#hex"} · `bible_flip` {pages[]} · `tablet` {title, lines[] (máx. 7 líneas cortas), red} · `altar_fire` · `law_grace` {scroll} · `temple` · `drop` {color:"gold"|"ink"} · `dark_vs_light` · `heart` · `hourglass` · `dust_spirit` · `crosses` · `clouds_orb` · `abyss` · `tomb_night` · `tomb_open` · `two_doors` {right:"red"} · `sprout` · `trumpet` · `holy_city` · `light_tunnel` {color:"red"} · `garden_tree` {flood} · `angels` {dark} · `goblet` {toWine} · `giant` · `chains` {color:"gold"} · `cave_candle` {appearAt} · `carved_text` {text, size} · `scroll_fire` {title, lines[]}
 - Para escenas nuevas se puede añadir un preset en `pipeline/presets.js` y ejecutar `python pipeline/build_engine.py`.

@@ -1,0 +1,55 @@
+{
+ "id": "endor",
+ "title": "Un REY habló con un DIFUNTO… y le respondió 👁️ #Shorts",
+ "scenes": [
+  {"text": "Un rey de Israel fue de noche a buscar a una médium, para hablar con un difunto... y el difunto respondió. Lo que le dijo, se cumplió al día siguiente.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "low", "fx": "smoke", "cast": [
+     {"x": -0.9, "z": 0.3, "ry": 0.5, "look": {"robe": "#3a2a4a", "head": "hood", "beard": false, "skin": "#b98a64"}, "action": "raise"},
+     {"x": 0.9, "z": -0.2, "ry": -0.4, "look": {"robe": "#d8d8e8", "hair": "#e8e8f0", "ghost": true}, "appearAt": 1.0, "action": "point"}]},
+   "overlay": {"hook": {"l1": "UN REY HABLÓ", "l2": "CON UN DIFUNTO 👁️", "color": "#8fb0ff"}, "pills": [{"text": "Y lo que le dijo… se cumplió", "at": 4.0, "bg": "#ffffff"}]}},
+  {"text": "Primera de Samuel, capítulo veintiocho. El rey Saúl estaba desesperado: el ejército filisteo había llegado, y Dios ya no le respondía.",
+   "preset": "characters", "params": {"bg": "desert", "cam": "close", "focus": 0, "cast": [
+     {"x": 0, "z": 0, "ry": 0.2, "look": {"robe": "#7a1c2c", "head": "crown", "hair": "#2a1a10"}, "action": "sad"}]},
+   "overlay": {"title": "El rey Saúl", "card": {"ref": "1 Samuel 28:6", "text": "«Y consultó Saúl a Jehová; pero Jehová no le respondió, ni por sueños, ni por Urim, ni por profetas.»", "at": 2.8}}},
+  {"text": "Ni por sueños, ni por profetas. Silencio total. Y lo más irónico: el mismo Saúl había expulsado de Israel a todos los adivinos.",
+   "preset": "characters", "params": {"bg": "desert", "cam": "wide", "cast": [
+     {"x": -1.2, "z": 0, "ry": 0.4, "look": {"robe": "#7a1c2c", "head": "crown"}, "action": "angry"},
+     {"x": 1.3, "z": -0.4, "ry": -0.3, "look": {"robe": "#3a2a4a", "head": "hood", "beard": false}, "action": "idle", "walkTo": [3.5, -1.5], "walkAt": 1.2, "walkDur": 3},
+     {"x": 2.1, "z": 0.4, "ry": -0.3, "look": {"robe": "#2a3a2a", "head": "hood"}, "action": "idle", "walkTo": [4.2, -0.6], "walkAt": 1.4, "walkDur": 3}]},
+   "overlay": {"title": "La gran ironía", "pills": [{"text": "Saúl había expulsado a los adivinos", "at": 2.6, "bg": "#d8a441"}]}},
+  {"text": "Pero se disfrazó... y fue de noche a Endor, donde vivía una mujer que, según decían, podía consultar a los muertos.",
+   "preset": "characters", "params": {"bg": "night", "cam": "pan", "cast": [
+     {"x": -2.4, "z": 0, "ry": 1.2, "look": {"robe": "#2a2a30", "head": "hood"}, "action": "idle", "walkTo": [1.6, 0], "walkAt": 0.3, "walkDur": 4.5},
+     {"x": -3.2, "z": -0.5, "ry": 1.2, "look": {"robe": "#2a2a30", "head": "hood"}, "action": "idle", "walkTo": [0.8, -0.5], "walkAt": 0.3, "walkDur": 4.5}]},
+   "overlay": {"title": "Disfrazado, de noche", "pills": [{"text": "Rumbo a Endor 🌙", "at": 2.0, "bg": "#9fb6ff"}]}},
+  {"text": "Le pidió: hazme venir a Samuel, el profeta que había muerto. Y la mujer comenzó.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "wide", "fx": "smoke", "cast": [
+     {"x": -1.0, "z": 0.4, "ry": 0.5, "look": {"robe": "#2a2a30", "head": "hood"}, "action": "talk"},
+     {"x": 1.0, "z": 0.2, "ry": -0.5, "look": {"robe": "#3a2a4a", "head": "hood", "beard": false, "skin": "#b98a64"}, "action": "raise", "actionAt": 2.5, "before": "idle"}]},
+   "overlay": {"title": "«Hazme venir a Samuel»", "card": {"ref": "1 Samuel 28:11", "text": "«La mujer entonces dijo: ¿A quién te haré venir? Y él respondió: Hazme venir a Samuel.»", "at": 1.5}}},
+  {"text": "Y de pronto, la mujer gritó. Vio subir de la tierra a un anciano, cubierto con un manto.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "orbit", "fx": "smoke", "cast": [
+     {"x": -1.4, "z": 0.6, "ry": 0.6, "look": {"robe": "#3a2a4a", "head": "hood", "beard": false, "skin": "#b98a64"}, "action": "shock"},
+     {"x": 0.6, "z": -0.4, "ry": -0.2, "look": {"robe": "#d8d8e8", "hair": "#e8e8f0", "head": "hood", "ghost": true}, "appearAt": 0.6, "action": "idle"}]},
+   "overlay": {"title": "La mujer gritó", "card": {"ref": "1 Samuel 28:13-14", "text": "«…He visto dioses que suben de la tierra… Un hombre anciano viene, cubierto de un manto.»", "at": 2.4}}},
+  {"text": "Y Samuel le dijo a Saúl: ¿por qué me has inquietado, haciéndome venir? Mañana, tú y tus hijos estaréis conmigo.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "close", "focus": 1, "cast": [
+     {"x": -1.0, "z": 0.6, "ry": 0.6, "look": {"robe": "#2a2a30", "head": "hood"}, "action": "kneel"},
+     {"x": 0.7, "z": -0.3, "ry": -0.5, "look": {"robe": "#d8d8e8", "hair": "#e8e8f0", "ghost": true}, "appearAt": 0, "action": "point"}]},
+   "overlay": {"title": "La profecía", "card": {"ref": "1 Samuel 28:19", "text": "«…mañana estaréis conmigo, tú y tus hijos…»", "at": 3.0}}},
+  {"text": "Y así ocurrió. Al día siguiente, en la batalla del monte Gilboa, Saúl y sus hijos cayeron ante los filisteos.",
+   "preset": "characters", "params": {"bg": "fire", "cam": "wide", "fx": "fire", "cast": [
+     {"x": 0, "z": 0, "ry": 0, "look": {"robe": "#7a1c2c", "head": "crown"}, "action": "kneel"}]},
+   "overlay": {"title": "Se cumplió", "card": {"ref": "1 Samuel 31:6", "text": "«Así murió Saúl en aquel día, juntamente con sus tres hijos…»", "at": 2.4}}},
+  {"text": "Hasta hoy hay debate. ¿Era realmente Samuel? ¿O un espíritu engañador que se hizo pasar por él? Lo curioso es que la mujer se asustó, como si no esperara que funcionara.",
+   "preset": "two_doors", "params": {},
+   "overlay": {"title": "¿Era Samuel?", "pills": [{"text": "👻 Samuel real", "at": 1.6, "y": 1500, "bg": "#1f6f5c", "fg": "#ffffff"}, {"text": "😈 Un engaño", "at": 2.6, "y": 1650, "bg": "#7a1c1c", "fg": "#ffffff"}]}},
+  {"text": "Lo que la Biblia sí deja claro, es por qué cayó Saúl: por su rebelión contra Dios, y por haber consultado a una adivina. Primera de Crónicas, diez.",
+   "preset": "scroll_fire", "params": {"title": "1 CRÓNICAS 10:13"},
+   "overlay": {"title": "La razón", "card": {"ref": "1 Crónicas 10:13", "text": "«Así murió Saúl por su rebelión… y porque consultó a una adivina…»", "at": 2.6}}},
+  {"text": "Ahora dime tú: comenta fantasma, si crees que era Samuel. O comenta diablito, si crees que era un engaño. Y sígueme para más historias oscuras de la Biblia.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "wide", "fx": "smoke", "cast": [
+     {"x": 0, "z": 0, "ry": 0, "look": {"robe": "#d8d8e8", "hair": "#e8e8f0", "ghost": true}, "appearAt": 0, "action": "idle"}]},
+   "overlay": {"title": "¿Tú qué crees?", "titleSize": 110, "poll": {"a": "👻 Era Samuel", "b": "😈 Fue un engaño", "at": 1.0, "footer": "Comenta y sígueme para más"}}}
+ ]
+}
