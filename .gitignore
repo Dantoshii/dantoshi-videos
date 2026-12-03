@@ -1,5 +1,5 @@
 .venv/
-pipeline/models/
-pipeline/node_modules/
+pipeline/models
+pipeline/node_modules
 trabajo/
 salida/
