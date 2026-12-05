@@ -152,7 +152,8 @@ function person(o={}){const P=new THREE.Group();const ghost=!!o.ghost;
   const neck=new THREE.Mesh(new THREE.CylinderGeometry(.09,.1,.15,12),skinM);neck.position.y=2.26;P.add(neck);
   const head=new THREE.Group();head.position.y=2.52;P.add(head);
   head.add(new THREE.Mesh(new THREE.SphereGeometry(.24,24,20),skinM));
-  for(const s of[-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(.03,10,10),darkM);e.position.set(s*.085,.03,.215);head.add(e)}
+  if(COMIC){const wm=new THREE.MeshBasicMaterial({color:0xffffff,transparent:ghost,opacity:ghost?.6:1});for(const s of[-1,1]){const w=new THREE.Mesh(new THREE.SphereGeometry(.058,14,12),wm);w.scale.set(.8,1.15,.4);w.position.set(s*.088,.03,.203);head.add(w);const pu=new THREE.Mesh(new THREE.SphereGeometry(.034,12,10),darkM);pu.scale.set(.8,1.2,.4);pu.position.set(s*.088,.022,.222);head.add(pu);const hl=new THREE.Mesh(new THREE.SphereGeometry(.012,8,8),wm);hl.position.set(s*.088+.013,.045,.236);head.add(hl);const br=new THREE.Mesh(new THREE.BoxGeometry(.085,.016,.02),darkM);br.position.set(s*.088,.115,.215);br.rotation.z=-s*.18;head.add(br)}}
+  else for(const s of[-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(.03,10,10),darkM);e.position.set(s*.085,.03,.215);head.add(e)}
   const nose=new THREE.Mesh(new THREE.ConeGeometry(.035,.09,8),skinM);nose.rotation.x=Math.PI/2;nose.position.set(0,-.02,.24);head.add(nose);
   const hair=new THREE.Mesh(new THREE.SphereGeometry(.255,24,16,0,TAU,0,Math.PI*.55),hairM);hair.rotation.x=-.25;head.add(hair);
   if(o.beard!==false){const b=new THREE.Mesh(new THREE.SphereGeometry(.2,16,12),hairM);b.scale.set(.95,.9,.7);b.position.set(0,-.17,.09);head.add(b)}

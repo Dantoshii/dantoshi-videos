@@ -23,12 +23,12 @@ function drawOverlay(o,u,D){if(!o)return;if(o.hook)hook(o.hook,u,D);if(o.title)t
   if(o.poll)poll(o.poll,u,D)}
 // ===== construir escenas =====
 const S=[],OVS=[];
-PLAN.scenes.forEach((sc,i)=>{const g=G();const fn=(PRESETS[sc.preset]||PRESETS.bible)(g,sc.params||{});S.push(fn);OVS.push(sc.overlay||{})});
+PLAN.scenes.forEach((sc,i)=>{const g=G();const fn=(PRESETS[sc.preset]||PRESETS.bible)(g,sc.params||{});S.push(fn);OVS.push(sc.overlay||{})});if(COMIC)comicSetup();
 window.frame=(t)=>{let i=0;while(i<B.length-2&&t>=B[i+1])i++;const u=t-B[i],D=B[i+1]-B[i];
-  groups.forEach((g,j)=>g.visible=j===i);scene.fog.color.setHex(0x050307);scene.fog.density=.06;scene.background.setHex(0x050307);S[i](u,D,t);cam.updateMatrixWorld();composer.render();
+  groups.forEach((g,j)=>g.visible=j===i);scene.fog.color.setHex(0x050307);scene.fog.density=.06;scene.background.setHex(0x050307);S[i](u,D,t);cam.updateMatrixWorld();if(COMIC){comicRender(groups[i]);comicPanel(i,u,D,t,OVS[i]);comicOverlay(OVS[i],u,D,t,i);if(i===0&&u<.12){ctx.fillStyle=`rgba(255,255,255,${1-u/.12})`;ctx.fillRect(0,0,1080,1920)}return out.toDataURL('image/jpeg',.92)}composer.render();
   ctx.drawImage(renderer.domElement,0,0,1080,1920);const vg=ctx.createRadialGradient(540,960,500,540,960,1200);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.55)');ctx.fillStyle=vg;ctx.fillRect(0,0,1080,1920);
   drawOverlay(OVS[i],u,D);
   let f=0;if(i>0)f=Math.max(0,1-u/.25)*.9;if(D-u<.2&&i<B.length-2)f=Math.max(f,(1-(D-u)/.2)*.9);if(f>0){ctx.fillStyle=`rgba(0,0,0,${f})`;ctx.fillRect(0,0,1080,1920)}
   if(i===0&&u<.12){ctx.fillStyle=`rgba(255,255,255,${1-u/.12})`;ctx.fillRect(0,0,1080,1920)}
   return out.toDataURL('image/jpeg',.92)};
-await document.fonts.load('900 100px Inter');window.ready=true;
+await document.fonts.load('900 100px Inter');if(COMIC)await document.fonts.load('100px Bangers');window.ready=true;
