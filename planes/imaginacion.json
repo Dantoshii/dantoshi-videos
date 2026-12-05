@@ -1,0 +1,37 @@
+{"id": "imaginacion", "title": "¿Y si TODO lo que imaginas se volviera REAL? 😳 #Shorts",
+ "scenes": [
+  {"text": "Imagina que mañana despiertas... y todo lo que pase por tu mente se vuelve realidad. Suena perfecto. Pero el peor caso, casi nadie lo ve venir.",
+   "preset": "characters", "params": {"bg": "sky", "cam": "low", "fx": "motes", "cast": [
+     {"x": 0, "z": 0, "ry": 0, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "raise", "actionAt": 1.2, "before": "shock"}]},
+   "overlay": {"hook": {"l1": "TODO LO QUE IMAGINAS", "l2": "SE VUELVE REAL ✨", "color": "#7fd0ff"}, "pills": [{"text": "Y el peor caso… nadie lo ve venir", "at": 4.6, "bg": "#ffffff"}]}},
+  {"text": "Al principio, sería increíble. Piensas en tu comida favorita, y aparece. Piensas en una casa enorme, y ahí está.",
+   "preset": "characters", "params": {"bg": "desert", "cam": "pan", "cast": [
+     {"x": -1.8, "z": 0.2, "ry": 0.9, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "point", "walkTo": [0, 0.2], "walkAt": 0.2, "walkDur": 2.5}]},
+   "overlay": {"title": "El mejor caso", "pills": [{"text": "🍕 Lo piensas… y aparece", "at": 1.8, "y": 1600, "bg": "#d8a441"}, {"text": "🏰 Una casa enorme", "at": 4.0, "y": 1750, "bg": "#ffffff"}]}},
+  {"text": "Podrías sanar a un amigo enfermo con solo imaginarlo sano. O volar por encima de las nubes.",
+   "preset": "characters", "params": {"bg": "sky", "cam": "orbit", "fx": "motes", "cast": [
+     {"x": -0.9, "z": 0, "ry": 0.5, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "heal"},
+     {"x": 0.9, "z": 0, "ry": -0.5, "look": {"robe": "#8a8a7a", "hair": "#5a3a20"}, "action": "sad", "actionAt": 0, "before": "sad"}]},
+   "overlay": {"title": "Sanar y volar", "pills": [{"text": "❤️‍🩹 Sanar con la mente", "at": 1.6, "y": 1700, "bg": "#1f6f5c", "fg": "#ffffff"}]}},
+  {"text": "Pero hay un problema: tu mente nunca se calla. Según un estudio, tenemos unos seis mil pensamientos al día. Y no todos son buenos.",
+   "preset": "characters", "params": {"bg": "night", "cam": "close", "focus": 0, "cast": [
+     {"x": 0, "z": 0, "ry": 0, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "shock", "actionAt": 3.0, "before": "idle"}]},
+   "overlay": {"title": "El problema", "big": {"text": "6.000", "size": 190, "sub": "pensamientos al día", "at": 2.6, "y": 1500, "color": "#ff5a5a"}}},
+  {"text": "¿Y tus miedos? Si por un segundo imaginas una sombra detrás de la puerta... esa sombra aparece.",
+   "preset": "characters", "params": {"bg": "cave", "cam": "low", "fx": "smoke", "cast": [
+     {"x": -1.0, "z": 0.6, "ry": 0.6, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "shock", "actionAt": 2.8, "before": "idle"},
+     {"x": 0.9, "z": -0.6, "ry": -0.5, "look": {"robe": "#0a0a0f", "head": "hood", "beard": false, "skin": "#1a1a22", "scale": 1.6}, "appearAt": 2.6, "action": "raise"}]},
+   "overlay": {"title": "El peor caso: tus miedos", "pills": [{"text": "👁️ Lo que temes… existe", "at": 3.2, "y": 1700, "bg": "#7a1c1c", "fg": "#ffffff"}]}},
+  {"text": "Y si te enojas con alguien y piensas algo feo, aunque sea un instante... se cumple. Y no hay forma de deshacerlo.",
+   "preset": "characters", "params": {"bg": "fire", "cam": "wide", "fx": "fire", "cast": [
+     {"x": -1.0, "z": 0, "ry": 0.5, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "angry"},
+     {"x": 1.0, "z": 0, "ry": -0.5, "look": {"robe": "#6a4a2a", "hair": "#1a1a1a"}, "action": "kneel", "actionAt": 2.6, "before": "idle"}]},
+   "overlay": {"title": "Sin botón de deshacer", "pills": [{"text": "⛔ No se puede borrar", "at": 3.4, "y": 1700, "bg": "#7a1c1c", "fg": "#ffffff"}]}},
+  {"text": "Por eso, el verdadero poder no sería crear cosas... sino aprender a controlar lo que piensas.",
+   "preset": "light_tunnel", "params": {},
+   "overlay": {"title": "El verdadero poder", "pills": [{"text": "🧠 Controlar tus pensamientos", "at": 2.2, "y": 1700, "bg": "#d8a441"}]}},
+  {"text": "Comenta estrella si aceptarías este poder, o equis si lo rechazarías. Y sígueme para más preguntas locas.",
+   "preset": "characters", "params": {"bg": "sky", "cam": "orbit", "fx": "motes", "cast": [
+     {"x": 0, "z": 0, "ry": 0, "look": {"robe": "#3a5a8a", "hair": "#2a1a10", "beard": false}, "action": "raise"}]},
+   "overlay": {"title": "¿Tú lo aceptarías?", "titleSize": 100, "poll": {"a": "✨ Lo aceptaría", "b": "❌ Lo rechazaría", "at": 1.0, "footer": "Comenta y sígueme para más"}}}
+ ]}
