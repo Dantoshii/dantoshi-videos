@@ -23,7 +23,7 @@ Preparar **2 videos diarios, de lunes a domingo, para las 10:00 y las 15:00 hora
 - **Gancho en el segundo 0:** la frase más fuerte, sin saludo, con texto grande en pantalla (`overlay.hook`). En los primeros 5 segundos, un **bucle abierto** ("y lo que pasa al final, casi nadie lo sabe").
 - **Versículos exactos** (Reina-Valera 1960) en tarjetas (`overlay.card`). No inventar citas. Si hay interpretaciones distintas, presentarlas con equilibrio.
 - **Final con encuesta binaria por emoji** (`overlay.poll`): "comenta X si…, o Y si…". Nunca terminar solo con "¿tú qué crees?".
-- Duración total **1:25 a 1:40** (unas 210-240 palabras de narración en 10-13 escenas). Sin silencios largos.
+- Duración total **55 a 65 segundos** (unas 140-160 palabras de narración en 6-8 escenas). Sin silencios largos.
 - Voz `em_alex` (Kokoro). **Sin música** y **sin ruidos de fondo continuos** (al dueño no le gustan); solo efectos puntuales (ya los pone `pipeline/sfx.py`).
 - Escribir los números de capítulo y versículo **con palabras** en la narración ("Juan, capítulo dos"); en las tarjetas, con cifras.
 

@@ -3,7 +3,7 @@
  "title": "El LIBRO que NADIE puede leer… desde hace 600 años 📜 #Shorts",
  "scenes": [
   {
-   "text": "Este libro tiene seiscientos años... y nadie en la Tierra ha podido leer una sola palabra. Ni siquiera la inteligencia artificial.",
+   "text": "Este libro tiene seiscientos años... y nadie ha podido leer una sola palabra. Ni siquiera la inteligencia artificial.",
    "preset": "voynich",
    "params": {
     "left": "text",
@@ -26,26 +26,7 @@
    }
   },
   {
-   "text": "Se llama el Manuscrito Voynich. Tiene unas doscientas cuarenta páginas de pergamino, escritas en un alfabeto que no existe en ningún otro lugar del mundo.",
-   "preset": "voynich",
-   "params": {
-    "left": "text",
-    "right": "text",
-    "seed": 3
-   },
-   "overlay": {
-    "title": "El Manuscrito Voynich",
-    "pills": [
-     {
-      "text": "≈ 240 páginas · alfabeto desconocido",
-      "at": 2.4,
-      "bg": "#d8a441"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Y está lleno de dibujos extraños: plantas que ningún botánico ha podido identificar, mapas de estrellas, y figuras humanas en piscinas conectadas por tubos.",
+   "text": "Es el Manuscrito Voynich: doscientas cuarenta páginas en un alfabeto desconocido, con plantas que no existen, y mapas de estrellas.",
    "preset": "voynich",
    "params": {
     "left": "stars",
@@ -53,33 +34,26 @@
     "seed": 5
    },
    "overlay": {
-    "title": "Dibujos imposibles",
+    "title": "El Manuscrito Voynich",
     "pills": [
      {
-      "text": "🌿 Plantas desconocidas",
-      "at": 1.6,
-      "y": 1480,
+      "text": "≈ 240 páginas · alfabeto desconocido",
+      "at": 1.8,
+      "y": 1600,
+      "bg": "#d8a441"
+     },
+     {
+      "text": "🌿 Plantas que no existen",
+      "at": 3.4,
+      "y": 1750,
       "bg": "#2f6a2a",
-      "fg": "#ffffff"
-     },
-     {
-      "text": "✨ Mapas de estrellas",
-      "at": 2.8,
-      "y": 1620,
-      "bg": "#c09030"
-     },
-     {
-      "text": "💧 Piscinas y tubos",
-      "at": 4.0,
-      "y": 1760,
-      "bg": "#3a5a8a",
       "fg": "#ffffff"
      }
     ]
    }
   },
   {
-   "text": "En el año dos mil nueve, la Universidad de Arizona analizó el pergamino con carbono catorce. El resultado: fue fabricado entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho.",
+   "text": "El carbono catorce reveló que su pergamino es de entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho.",
    "preset": "characters",
    "params": {
     "bg": "temple",
@@ -114,13 +88,13 @@
      "text": "1404 – 1438",
      "size": 150,
      "sub": "fecha del pergamino",
-     "at": 2.6,
+     "at": 1.6,
      "y": 1500
     }
    }
   },
   {
-   "text": "Su historia es casi tan misteriosa como su texto. Una carta del siglo diecisiete cuenta que el emperador Rodolfo segundo lo compró por seiscientos ducados de oro.",
+   "text": "Y una carta antigua cuenta que el emperador Rodolfo segundo pagó seiscientos ducados de oro por él.",
    "preset": "characters",
    "params": {
     "bg": "temple",
@@ -145,7 +119,7 @@
     "pills": [
      {
       "text": "💰 600 ducados de oro",
-      "at": 3.0,
+      "at": 2.2,
       "y": 1700,
       "bg": "#d8a441"
      }
@@ -153,7 +127,7 @@
    }
   },
   {
-   "text": "Después desapareció durante siglos. Hasta que en mil novecientos doce, un comerciante de libros antiguos, Wilfrid Voynich, lo encontró en un colegio jesuita cerca de Roma.",
+   "text": "Estuvo perdido durante siglos, hasta que en mil novecientos doce lo encontró un librero llamado Wilfrid Voynich.",
    "preset": "characters",
    "params": {
     "bg": "temple",
@@ -172,8 +146,8 @@
        0.2,
        0.3
       ],
-      "walkAt": 0.4,
-      "walkDur": 3.5
+      "walkAt": 0.3,
+      "walkDur": 3
      },
      {
       "x": 1.6,
@@ -193,7 +167,7 @@
     "pills": [
      {
       "text": "Wilfrid Voynich, librero",
-      "at": 3.0,
+      "at": 2.4,
       "y": 1700,
       "bg": "#ffffff"
      }
@@ -201,7 +175,7 @@
    }
   },
   {
-   "text": "Desde entonces, los mejores descifradores lo intentaron. Incluso William Friedman, el criptógrafo que ayudó a romper códigos en la Segunda Guerra Mundial. Ninguno lo logró.",
+   "text": "Los mejores descifradores, incluso los que rompieron códigos en la Segunda Guerra Mundial... fracasaron.",
    "preset": "characters",
    "params": {
     "bg": "night",
@@ -247,7 +221,7 @@
     "pills": [
      {
       "text": "❌ Nadie lo ha descifrado",
-      "at": 3.2,
+      "at": 2.4,
       "y": 1700,
       "bg": "#7a1c1c",
       "fg": "#ffffff"
@@ -256,7 +230,7 @@
    }
   },
   {
-   "text": "Y aquí está lo más extraño: el texto no parece aleatorio. Tiene palabras que se repiten, y patrones muy parecidos a los de un idioma real.",
+   "text": "Y lo más extraño: el texto tiene patrones de un idioma real. No parece escrito al azar.",
    "preset": "voynich",
    "params": {
     "left": "text",
@@ -269,7 +243,7 @@
     "pills": [
      {
       "text": "Patrones como un idioma real",
-      "at": 2.4,
+      "at": 2.0,
       "y": 1700,
       "bg": "#d8a441"
      }
@@ -277,7 +251,7 @@
    }
   },
   {
-   "text": "Por eso hay tres grandes teorías: que es un código secreto, que es un idioma perdido o inventado... o que todo es un engaño muy bien hecho.",
+   "text": "Entonces, ¿es un código secreto, un idioma perdido... o un engaño perfecto?",
    "preset": "two_doors",
    "params": {
     "right": "red"
@@ -287,21 +261,21 @@
     "pills": [
      {
       "text": "🔒 Código secreto",
-      "at": 1.6,
+      "at": 1.0,
       "y": 1460,
       "bg": "#1f6f5c",
       "fg": "#ffffff"
      },
      {
       "text": "🗣️ Idioma perdido",
-      "at": 2.8,
+      "at": 2.0,
       "y": 1600,
       "bg": "#3a5a8a",
       "fg": "#ffffff"
      },
      {
       "text": "🎭 Un engaño",
-      "at": 4.2,
+      "at": 3.0,
       "y": 1740,
       "bg": "#7a1c1c",
       "fg": "#ffffff"
@@ -310,33 +284,7 @@
    }
   },
   {
-   "text": "Hoy el manuscrito está guardado en la biblioteca Beinecke, de la Universidad de Yale. Y cualquiera puede verlo completo en internet.",
-   "preset": "voynich",
-   "params": {
-    "left": "pools",
-    "right": "stars",
-    "seed": 12
-   },
-   "overlay": {
-    "title": "¿Dónde está hoy?",
-    "pills": [
-     {
-      "text": "📍 Biblioteca Beinecke, Yale",
-      "at": 2.0,
-      "y": 1600,
-      "bg": "#d8a441"
-     },
-     {
-      "text": "Puedes verlo completo en internet",
-      "at": 3.6,
-      "y": 1750,
-      "bg": "#ffffff"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Ahora dime tú: comenta candado, si crees que es un código secreto. O comenta máscara, si crees que es un engaño. Y sígueme para más misterios.",
+   "text": "Comenta candado si crees que es un código, o máscara si es un engaño. Y sígueme para más misterios.",
    "preset": "voynich",
    "params": {
     "left": "text",
